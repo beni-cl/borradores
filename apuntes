@@ -1,0 +1,16 @@
+para filtrar resultados:
+
+Ocultar errores: 2>/dev/null
+Ocultar resultados normales: 1>/dev/null (o simplemente >/dev/null)
+Ocultar los dos: >/dev/null 2>&1 (manda el canal 2 al mismo lugar que el 1)
+
+1 es el valor de stdout que es todo lo que salio bien
+2 es el valor de stderr  questodo lo que salio mal
+
+Todo esto dice que lo bueno o  lo malo no se muestre
+
+Comandos:
+
+Grep: Dentro de un archivo permite buscar una palabra en especifico (mostrando la linea  completa de donde esta)
+sort: ordena las líneas (por defecto alfabéticamente), y como efecto, las líneas idénticas quedan una al lado de la otra
+uniq: solo detecta repetidos que estén uno al lado del otro puede mostrarlas, ocultarlas o contar cuantas veces se repitio
